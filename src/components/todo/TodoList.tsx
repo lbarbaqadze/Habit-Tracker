@@ -64,7 +64,7 @@ export function TodoItem({ todo, index }: TodoItemProps) {
             onChange={(e) => setText(e.target.value)}
             onBlur={save}
             onKeyDown={onKeyDown}
-            className="flex-1 bg-transparent text-sm outline-none"
+            className="flex-1 bg-transparent text-base outline-none"
           />
         ) : (
           <button
@@ -127,7 +127,7 @@ export function TodoInput({ onAdd }: TodoInputProps) {
         onFocus={() => setFocused(true)}
         onBlur={() => setFocused(false)}
         placeholder="What needs to get done?"
-        className="flex-1 bg-transparent text-sm placeholder:text-muted/70 outline-none"
+        className="flex-1 bg-transparent text-base placeholder:text-muted/70 outline-none"
       />
       {value.trim() && (
         <button

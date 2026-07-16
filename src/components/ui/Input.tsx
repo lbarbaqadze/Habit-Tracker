@@ -4,7 +4,7 @@ export function Input({
   className,
   ...props
 }: React.InputHTMLAttributes<HTMLInputElement>) {
-  return <input className={cn("field-input", className)} {...props} />;
+  return <input className={cn("field-input text-base", className)} {...props} />;
 }
 
 export function Textarea({
@@ -12,7 +12,7 @@ export function Textarea({
   ...props
 }: React.TextareaHTMLAttributes<HTMLTextAreaElement>) {
   return (
-    <textarea className={cn("field-input resize-none", className)} {...props} />
+    <textarea className={cn("field-input text-base resize-none", className)} {...props} />
   );
 }
 
@@ -32,5 +32,5 @@ export function Select({
   className,
   ...props
 }: React.SelectHTMLAttributes<HTMLSelectElement>) {
-  return <select className={cn("field-input", className)} {...props} />;
+  return <select className={cn("field-input text-base", className)} {...props} />;
 }

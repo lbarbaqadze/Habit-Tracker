@@ -16,7 +16,7 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+    <div className="fixed inset-0 z-50 flex items-end justify-center overflow-y-auto p-4 sm:items-center">
       <div
         className="absolute inset-0 bg-black/70 backdrop-blur-sm"
         onClick={onClose}
@@ -24,7 +24,7 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
       />
       <div
         className={cn(
-          "glass-modal relative z-10 w-full max-w-md animate-fade-in-up p-6",
+          "glass-modal relative z-10 my-auto w-full max-w-md max-h-[min(90dvh,100%)] overflow-y-auto animate-fade-in-up p-6",
           className
         )}
         role="dialog"

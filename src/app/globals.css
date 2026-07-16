@@ -42,6 +42,8 @@
 
 html {
   height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -70,11 +72,22 @@ button:disabled {
   border-color: var(--card-border);
   background: color-mix(in oklab, var(--foreground) 5%, transparent);
   padding: 0.5rem 0.75rem;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--foreground);
   outline: none;
   transition: all 0.3s;
+}
+
+input[type="text"],
+input[type="search"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  font-size: 16px;
 }
 
 .field-input::placeholder {
@@ -110,8 +123,8 @@ button:disabled {
   border-color: var(--card-border);
   background: var(--card);
   padding: 0.5rem 0.75rem 0.5rem 2.25rem;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--foreground);
   outline: none;
   backdrop-filter: blur(24px);

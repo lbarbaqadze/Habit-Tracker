@@ -45,6 +45,8 @@ export default function SettingsPage() {
           <Input
             id="name"
             type="text"
+            autoComplete="name"
+            enterKeyHint="done"
             placeholder="Lasha"
             value={profile.name ?? ""}
             onChange={(e) =>

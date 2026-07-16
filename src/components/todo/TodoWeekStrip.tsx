@@ -45,8 +45,8 @@ export function TodoWeekStrip({ todos, compact }: TodoWeekStripProps) {
               className={cn(
                 "mt-1.5 flex h-6 w-6 items-center justify-center rounded-md text-[10px] font-semibold tabular-nums",
                 !hasTasks && "bg-foreground/4 text-muted/60",
-                hasTasks && !allDone && "bg-amber-500/15 text-amber-600 dark:text-amber-400",
-                allDone && "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"
+                hasTasks && !allDone && "bg-amber-500/15 text-amber-500",
+                allDone && "bg-emerald-500/15 text-emerald-500"
               )}
             >
               {hasTasks ? day.done : "·"}

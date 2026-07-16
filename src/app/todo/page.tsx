@@ -62,7 +62,7 @@ export default function TodoPage() {
           {yesterdayLeft.length > 0 && (
             <div className="mt-4 rounded-xl border border-amber-500/15 bg-amber-500/5 p-3">
               <div className="mb-2 flex items-center justify-between gap-2">
-                <p className="text-xs font-medium text-amber-700 dark:text-amber-300">
+                <p className="text-xs font-medium text-amber-500">
                   From yesterday ({yesterdayLeft.length})
                 </p>
                 <button
@@ -121,7 +121,7 @@ export default function TodoPage() {
 
                 {done.length > 0 && active.length === 0 && (
                   <div className="mb-4 rounded-xl border border-emerald-500/15 bg-emerald-500/5 px-4 py-6 text-center">
-                    <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300">
+                    <p className="text-sm font-medium text-emerald-500">
                       All done for today
                     </p>
                     <p className="mt-1 text-xs text-muted">
