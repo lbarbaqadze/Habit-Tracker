@@ -44,7 +44,7 @@ export const metadata: Metadata = {
 const themeScript = `
 (function () {
   try {
-    var theme = localStorage.getItem("theme") || "dark";
+    var theme = localStorage.getItem("theme") || "light";
     document.documentElement.classList.toggle("dark", theme === "dark");
   } catch (e) {}
 })();

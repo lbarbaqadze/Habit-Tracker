@@ -28,14 +28,14 @@ function applyTheme(theme: Theme) {
 function readStoredTheme(): Theme {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    return stored === "light" ? "light" : "dark";
+    return stored === "dark" ? "dark" : "light";
   } catch {
-    return "dark";
+    return "light";
   }
 }
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>("dark");
+  const [theme, setThemeState] = useState<Theme>("light");
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -55,8 +55,8 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
   const value = useMemo(
     () => ({
-      theme: ready ? theme : "dark",
-      resolvedTheme: ready ? theme : "dark",
+      theme: ready ? theme : "light",
+      resolvedTheme: ready ? theme : "light",
       setTheme,
     }),
     [ready, theme, setTheme]
